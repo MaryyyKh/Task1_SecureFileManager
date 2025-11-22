@@ -1,0 +1,2 @@
+bcrypt==4.1.2
+defusedxml==0.7.1
